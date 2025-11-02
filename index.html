@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>INSIGNIA — We Design Intelligence</title>
+  <meta name="description" content="INSIGNIA — Tailored AI Systems for Human and Business Growth.">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --x: 50%; --y: 50%; }
+    .bg-lab {
+      background: radial-gradient(1200px 400px at 50% -10%, rgba(111,66,193,0.20), transparent 50%),
+                  radial-gradient(1000px 300px at 10% 20%, rgba(0,191,255,0.10), transparent 40%),
+                  #0B0B0D;
+    }
+    .glow:hover::after {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: 1.5rem;
+      pointer-events: none;
+      opacity: 1;
+      background: radial-gradient(600px 200px at var(--x) var(--y), rgba(0,255,157,0.15), transparent 40%);
+    }
+  </style>
+</head>
+<body class="text-white bg-lab" onmousemove="document.documentElement.style.setProperty('--x', event.clientX + 'px'); document.documentElement.style.setProperty('--y', event.clientY + 'px');">
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-black/20 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="font-semibold tracking-widest text-white text-sm md:text-base">INSIGNIA<span class="text-[#00FF9D]">.AI</span></a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-white/80">
+        <a href="#vision" class="hover:text-white">Vision</a>
+        <a href="#expertise" class="hover:text-white">Expertise</a>
+        <a href="#lab" class="hover:text-white">The Lab</a>
+        <a href="#roadmap" class="hover:text-white">Roadmap</a>
+        <a href="#join" class="hover:text-white">Join</a>
+      </nav>
+      <a href="#join" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm hover:bg-white/10 transition">Join the Lab</a>
+    </div>
+  </header>
+
+  <!-- Section helper -->
+  <div id="home" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div>
+        <p class="text-xs uppercase tracking-[0.35em] text-white/60">Tailored Intelligence</p>
+        <h1 class="mt-3 text-3xl md:text-5xl font-semibold leading-tight">
+          We <span class="text-transparent bg-clip-text" style="background-image: linear-gradient(90deg, #00FF9D, #6F42C1);">Design Intelligence</span>
+        </h1>
+        <p class="mt-4 text-white/70 md:text-lg leading-relaxed max-w-prose">
+          INSIGNIA is an engineering house for AI systems that amplify human performance and business efficiency. We build <em>tailored</em> agents, data flows and cognitive interfaces.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#vision" class="rounded-xl px-5 py-3 bg-white text-black font-medium hover:bg-white/90">Explore the Vision</a>
+          <a href="#join" class="rounded-xl px-5 py-3 border border-white/20 hover:bg-white/10">Get Early Access</a>
+        </div>
+        <div class="mt-6 text-xs text-white/50">Built by Humans, Enhanced by Intelligence.</div>
+      </div>
+
+      <div>
+        <div class="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-[#111113] via-[#0B0B0D] to-[#111113] p-6 md:p-10">
+          <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(400px 200px at 20% 0%, rgba(255,107,53,0.10), transparent 60%);"></div>
+          <div class="grid grid-cols-2 gap-4 md:gap-6">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4"><p class="text-xs text-white/60">Cognitive Design</p><h4 class="mt-1 font-semibold">Human + Machine</h4></div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4"><p class="text-xs text-white/60">Applied Intelligence</p><h4 class="mt-1 font-semibold">Automations</h4></div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4"><p class="text-xs text-white/60">Tailored Agents</p><h4 class="mt-1 font-semibold">Adaptive Systems</h4></div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4"><p class="text-xs text-white/60">Data Orchestration</p><h4 class="mt-1 font-semibold">n8n / APIs</h4></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vision -->
+  <section id="vision" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <div class="max-w-3xl">
+      <h2 class="text-2xl md:text-3xl font-semibold">Philosophy</h2>
+      <p class="mt-4 text-white/70 leading-relaxed">
+        INSIGNIA is not a toolset. It is an intersection between human intention and artificial intelligence. We engineer intelligence that adapts, learns and amplifies human potential — ethically, pragmatically, beautifully.
+      </p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-5 md:gap-6">
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4">
+          <div class="text-2xl">🧠</div>
+          <div><h3 class="text-lg md:text-xl font-semibold">Tailored AI Systems</h3><p class="mt-2 text-sm md:text-base text-white/70 leading-relaxed">Custom agents for performance and efficiency. From conversation to action: planning, memory, execution.</p></div>
+        </div>
+      </div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4">
+          <div class="text-2xl">⚙️</div>
+          <div><h3 class="text-lg md:text-xl font-semibold">Applied Intelligence</h3><p class="mt-2 text-sm md:text-base text-white/70 leading-relaxed">Automation and data orchestration across CRMs, ops tools and finance stacks.</p></div>
+        </div>
+      </div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4">
+          <div class="text-2xl">🎛️</div>
+          <div><h3 class="text-lg md:text-xl font-semibold">Cognitive Design</h3><p class="mt-2 text-sm md:text-base text-white/70 leading-relaxed">Human-centered interfaces that turn complexity into clarity and momentum.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise -->
+  <section id="expertise" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <h2 class="text-2xl md:text-3xl font-semibold">Core Expertise</h2>
+    <div class="mt-8 grid md:grid-cols-3 gap-5 md:gap-6">
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4"><div class="text-2xl">🗂️</div><div><h3 class="text-lg md:text-xl font-semibold">Second Brain</h3><p class="mt-2 text-sm md:text-base text-white/70">Personal knowledge + action engine. Memory, tasks, calendar, inbox, and agents that work with you.</p></div></div>
+      </div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4"><div class="text-2xl">🍽️</div><div><h3 class="text-lg md:text-xl font-semibold">Hosteleria AI</h3><p class="mt-2 text-sm md:text-base text-white/70">Hospitality intelligence: staffing, reservations, feedback loops, menu intelligence, and service KPIs.</p></div></div>
+      </div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="flex items-start gap-4"><div class="text-2xl">🏢</div><div><h3 class="text-lg md:text-xl font-semibold">Estate AI</h3><p class="mt-2 text-sm md:text-base text-white/70">Real estate agents for CRM follow-ups, aftersales workflows, and partner orchestration.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lab -->
+  <section id="lab" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-semibold">The Lab</h2>
+        <p class="mt-4 text-white/70 leading-relaxed">
+          InsigniaLabs is our experimental space — where Second Brain, Hosteleria AI and Estate AI are born. It’s where ideas evolve before becoming tailored systems. R&D for real-world intelligence.
+        </p>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <ul class="space-y-3 text-white/80">
+          <li>• Prototyping agents with memory and tools</li>
+          <li>• Orchestrating data via n8n, webhooks, and APIs</li>
+          <li>• Integrating calendars, email, CRMs and finance</li>
+          <li>• Measuring outcomes: time saved, revenue impact</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="roadmap" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <h2 class="text-2xl md:text-3xl font-semibold">Roadmap</h2>
+    <div class="mt-8 grid md:grid-cols-4 gap-5 md:gap-6">
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8"><div class="flex items-start gap-4"><div class="text-2xl">🚀</div><div><h3 class="text-lg md:text-xl font-semibold">Phase 1</h3><p class="mt-2 text-sm md:text-base text-white/70">Identity + Landing + Foundations.</p></div></div></div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8"><div class="flex items-start gap-4"><div class="text-2xl">🧩</div><div><h3 class="text-lg md:text-xl font-semibold">Phase 2</h3><p class="mt-2 text-sm md:text-base text-white/70">AI Hub: n8n orchestration, connectors, tool stack.</p></div></div></div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8"><div class="flex items-start gap-4"><div class="text-2xl">🧪</div><div><h3 class="text-lg md:text-xl font-semibold">Phase 3</h3><p class="mt-2 text-sm md:text-base text-white/70">Productization: Second Brain, Hosteleria AI, Estate AI.</p></div></div></div>
+      <div class="relative group glow overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8"><div class="flex items-start gap-4"><div class="text-2xl">📈</div><div><h3 class="text-lg md:text-xl font-semibold">Phase 4</h3><p class="mt-2 text-sm md:text-base text-white/70">Tailored AI for premium clients + partner systems.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="max-w-6xl mx-auto px-4 md:px-8 py-20">
+    <div class="max-w-2xl">
+      <h2 class="text-2xl md:text-3xl font-semibold">Join the Experiment</h2>
+      <p class="mt-3 text-white/70">Be part of the new era of tailored intelligence. Early access, updates and private betas.</p>
+    </div>
+    <form class="mt-6 flex flex-col sm:flex-row gap-3 max-w-xl" onsubmit="event.preventDefault(); this.querySelector('button').innerText='Thanks!'; alert('Subscribed (demo). We will connect a real form later.');">
+      <input type="email" required placeholder="your@email.com" class="flex-1 rounded-xl bg-white/5 border border-white/15 px-4 py-3 outline-none focus:border-white/40"/>
+      <button class="rounded-xl px-5 py-3 bg-white text-black font-medium hover:bg-white/90">Join the Lab</button>
+    </form>
+    <p class="mt-3 text-xs text-white/50">We respect your time and inbox.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-white/60 text-sm">© 2025 INSIGNIA — Built by Humans, Enhanced by Intelligence.</p>
+      <div class="flex items-center gap-4 text-white/70 text-sm">
+        <a href="#" class="hover:text-white">LinkedIn</a>
+        <a href="#" class="hover:text-white">GitHub</a>
+        <a href="#" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
